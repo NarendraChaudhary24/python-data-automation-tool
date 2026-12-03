@@ -344,31 +344,31 @@ def _render_shell_html(
   <title>{_esc(title)}</title>
   <style>
     :root {{
-      --bg: #0b1020;
-      --surface: #12192e;
-      --surface-2: #17203a;
-      --border: #263256;
-      --text: #e6ecf8;
-      --muted: #93a3c7;
-      --cyan: #38bdf8;
-      --teal: #10b981;
-      --amber: #f59e0b;
-      --red: #f43f5e;
-      --blue: #60a5fa;
+      --bg: #fff1f5;
+      --surface: #ffffff;
+      --surface-2: #ffe4ec;
+      --border: #fbcfe8;
+      --text: #3b0a24;
+      --muted: #834361;
+      --cyan: #db2777;
+      --teal: #0f766e;
+      --amber: #b45309;
+      --red: #be123c;
+      --blue: #9d174d;
     }}
     * {{ box-sizing: border-box; }}
     body {{
       margin: 0;
       font-family: Inter, "Segoe UI", Roboto, system-ui, -apple-system, sans-serif;
-      background: radial-gradient(circle at top right, #162244 0%, var(--bg) 52%);
+      background: radial-gradient(circle at top right, #ffd6e7 0%, var(--bg) 55%);
       color: var(--text);
       line-height: 1.5;
     }}
     code {{
       font-family: "Cascadia Code", Consolas, monospace;
       font-size: 0.88em;
-      color: #93c5fd;
-      background: rgba(56, 189, 248, 0.08);
+      color: #be185d;
+      background: rgba(236, 72, 153, 0.10);
       padding: 0.12rem 0.35rem;
       border-radius: 4px;
     }}
@@ -385,9 +385,9 @@ def _render_shell_html(
       gap: 1.25rem;
       padding: 1.75rem;
       border-radius: 16px;
-      background: linear-gradient(135deg, rgba(20, 32, 62, 0.95), rgba(14, 22, 42, 0.98));
-      border: 1px solid var(--border);
-      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+      background: linear-gradient(135deg, #ffe4ef, #fff7fa);
+      border: 1px solid #f9a8d4;
+      box-shadow: 0 14px 36px rgba(219, 39, 119, 0.10);
       margin-bottom: 1.5rem;
     }}
     .hero-tag {{
@@ -402,6 +402,7 @@ def _render_shell_html(
       margin: 0;
       font-size: clamp(1.5rem, 2.5vw, 2.1rem);
       font-weight: 700;
+      color: #500724;
     }}
     .hero-sub {{
       margin: 0.35rem 0 0;
@@ -414,8 +415,8 @@ def _render_shell_html(
       gap: 0.75rem;
     }}
     .meta-pill {{
-      background: rgba(16, 185, 129, 0.09);
-      border: 1px solid rgba(16, 185, 129, 0.28);
+      background: rgba(236, 72, 153, 0.08);
+      border: 1px solid rgba(236, 72, 153, 0.28);
       padding: 0.45rem 0.8rem;
       border-radius: 10px;
       font-size: 0.84rem;
@@ -437,6 +438,7 @@ def _render_shell_html(
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 0.9rem 1.05rem;
+      box-shadow: 0 4px 14px rgba(219, 39, 119, 0.05);
     }}
     .strip-item span {{
       display: block;
@@ -445,7 +447,7 @@ def _render_shell_html(
     }}
     .strip-item strong {{
       font-size: 1.25rem;
-      color: #f8fafc;
+      color: #500724;
     }}
     .dataset-tabs {{
       display: flex;
@@ -477,8 +479,9 @@ def _render_shell_html(
       transform: translateY(-1px);
     }}
     .tab-btn.active {{
-      background: linear-gradient(135deg, rgba(56, 189, 248, 0.18), rgba(16, 185, 129, 0.12));
+      background: linear-gradient(135deg, #fce7f3, #fbcfe8);
       border-color: var(--cyan);
+      box-shadow: 0 4px 12px rgba(219, 39, 119, 0.14);
     }}
     .dataset-panel {{
       display: none;
@@ -496,13 +499,14 @@ def _render_shell_html(
     }}
     .eyebrow {{
       font-family: "Cascadia Code", Consolas, monospace;
-      color: var(--teal);
+      color: var(--cyan);
       font-size: 0.78rem;
       letter-spacing: 0.06em;
     }}
     .panel-header h2 {{
       margin: 0.15rem 0 0.2rem;
       font-size: 1.45rem;
+      color: #500724;
     }}
     .source-path {{
       margin: 0;
@@ -517,9 +521,9 @@ def _render_shell_html(
     }}
     .artifact-pill {{
       text-decoration: none;
-      color: #dbeafe;
-      background: var(--surface-2);
-      border: 1px solid var(--border);
+      color: #831843;
+      background: #fff0f6;
+      border: 1px solid #f9a8d4;
       padding: 0.42rem 0.75rem;
       border-radius: 999px;
       font-size: 0.8rem;
@@ -527,7 +531,8 @@ def _render_shell_html(
     }}
     .artifact-pill:hover {{
       border-color: var(--cyan);
-      color: #ffffff;
+      background: #fce7f3;
+      color: #500724;
     }}
     .kpi-grid {{
       display: grid;
@@ -540,6 +545,7 @@ def _render_shell_html(
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 1rem 1.15rem;
+      box-shadow: 0 4px 14px rgba(219, 39, 119, 0.05);
     }}
     .kpi-label {{
       display: block;
@@ -550,11 +556,11 @@ def _render_shell_html(
       display: block;
       margin: 0.25rem 0;
       font-size: 1.28rem;
-      color: #ffffff;
+      color: #500724;
     }}
     .kpi-sub {{
       font-size: 0.8rem;
-      color: var(--teal);
+      color: var(--cyan);
     }}
     .two-col {{
       display: grid;
@@ -567,11 +573,13 @@ def _render_shell_html(
       border-radius: 14px;
       padding: 1.15rem 1.25rem;
       margin-bottom: 1rem;
+      box-shadow: 0 4px 16px rgba(219, 39, 119, 0.05);
     }}
     .card h3 {{
       margin: 0 0 0.85rem;
       font-size: 1.05rem;
       font-weight: 600;
+      color: #500724;
     }}
     .hint {{
       color: var(--muted);
@@ -588,7 +596,7 @@ def _render_shell_html(
     }}
     th, td {{
       padding: 0.55rem 0.65rem;
-      border-bottom: 1px solid rgba(38, 50, 86, 0.7);
+      border-bottom: 1px solid rgba(244, 114, 182, 0.25);
       text-align: left;
       white-space: nowrap;
     }}
@@ -618,13 +626,13 @@ def _render_shell_html(
       border-radius: 999px;
       font-size: 0.76rem;
       font-weight: 600;
-      background: rgba(148, 163, 184, 0.15);
-      color: var(--text);
+      background: #fce7f3;
+      color: #831843;
     }}
-    .badge-teal {{ background: rgba(16, 185, 129, 0.16); color: #6ee7b7; }}
-    .badge-amber {{ background: rgba(245, 158, 11, 0.16); color: #fcd34d; }}
-    .badge-blue {{ background: rgba(96, 165, 250, 0.16); color: #93c5fd; }}
-    .badge-red {{ background: rgba(244, 63, 94, 0.18); color: #fda4af; }}
+    .badge-teal {{ background: #d1fae5; color: #065f46; }}
+    .badge-amber {{ background: #fef3c7; color: #92400e; }}
+    .badge-blue {{ background: #fce7f3; color: #9d174d; }}
+    .badge-red {{ background: #ffe4e6; color: #9f1239; }}
     .corr-list {{
       display: flex;
       flex-direction: column;
@@ -647,8 +655,8 @@ def _render_shell_html(
       height: 100%;
       border-radius: 999px;
     }}
-    .corr-pos {{ background: linear-gradient(90deg, #38bdf8, #10b981); }}
-    .corr-neg {{ background: linear-gradient(90deg, #f59e0b, #f43f5e); }}
+    .corr-pos {{ background: linear-gradient(90deg, #f472b6, #db2777); }}
+    .corr-neg {{ background: linear-gradient(90deg, #fb7185, #be123c); }}
     .corr-val {{
       text-align: right;
       font-family: "Cascadia Code", Consolas, monospace;
@@ -670,7 +678,7 @@ def _render_shell_html(
       gap: 1rem;
     }}
     .chart-card {{
-      background: var(--surface-2);
+      background: #fff7fa;
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 0.9rem;
@@ -681,6 +689,7 @@ def _render_shell_html(
     .chart-head h4 {{
       margin: 0;
       font-size: 0.98rem;
+      color: #500724;
     }}
     .chart-head p {{
       margin: 0.2rem 0 0;
@@ -689,7 +698,7 @@ def _render_shell_html(
     }}
     .chart-img-btn {{
       padding: 0;
-      border: none;
+      border: 1px solid #fbcfe8;
       background: #ffffff;
       border-radius: 8px;
       overflow: hidden;
@@ -703,7 +712,7 @@ def _render_shell_html(
     .lightbox {{
       position: fixed;
       inset: 0;
-      background: rgba(5, 8, 18, 0.88);
+      background: rgba(59, 10, 36, 0.72);
       display: none;
       align-items: center;
       justify-content: center;
