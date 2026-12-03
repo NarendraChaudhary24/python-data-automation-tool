@@ -1,0 +1,511 @@
+order_id,order_date,customer_id,category,sub_category,region,payment_method,quantity,unit_price,discount_pct,shipping_cost,total_amount,coupon_code,customer_rating
+ORD-10000,2026-05-10,CUST-1157,Books & Media  ,Python Cookbook,  Asia Pacific ,Apple Pay,3,15.18,20.0,13.7,50.13,,4.2
+ORD-10001,2026-06-09,CUST-1221,Apparel,Jacket,Europe,Bank Transfer,45,72.1,0.0,9.98,370.48,WELCOME15,4.8
+ORD-10002,2026-03-31,CUST-1239,Books & Media,Design Patterns,Latin America,Bank Transfer,2,52.81,0.0,8.4,114.02,,4.5
+ORD-10003,2026-05-04,CUST-1234,Books & Media,Python Cookbook,North America,Credit Card,5,35.83,0.0,2.34,181.49,,3.6
+ORD-10004,2026-06-11,CUST-1048,Apparel,Jacket,,Credit Card,5,119.54,15.0,6.97,515.01,,4.8
+ORD-10005,2026-04-02,CUST-1040,Electronics,SSD Drive,,Apple Pay,1,471.63,10.0,8.26,432.73,WELCOME15,4.0
+ORD-10006,2026-05-24,CUST-1152,Home & Kitchen,Desk Lamp,Europe,,3,185.76,5.0,10.07,539.49,VIP20,4.0
+ORD-10007,2026-03-20,CUST-1274,Electronics,Smartwatch,Asia Pacific,Credit Card,3,80.27,0.0,5.28,246.09,,3.9
+ORD-10008,2026-05-06,CUST-1175,Home & Kitchen,Air Fryer,Asia Pacific,Credit Card,3,27.86,0.0,13.0,96.58,,3.9
+ORD-10009,2026-06-22,CUST-1336,Electronics,Smartwatch,Europe,Credit Card,4,227.41,10.0,6.51,825.19,VIP20,
+ORD-10010,2026-05-13,CUST-1315,Fitness,Dumbbell Set,North America,Debit Card,4,174.64,10.0,8.09,636.79,VIP20,3.5
+ORD-10011,2026-03-30,CUST-1219,Apparel,T-Shirt,North America,PayPal,2,39.57,15.0,13.65,80.92,WELCOME15,4.4
+ORD-10012,2026-04-29,CUST-1205,Home & Kitchen,Espresso Maker,North America,Credit Card,4,32.74,5.0,5.94,130.35,WELCOME15,5.0
+ORD-10013,2026-03-17,CUST-1028,Electronics,Smartwatch,Europe,Credit Card,5,402.5,0.0,17.25,2029.75,SAVE10,4.4
+ORD-10014,2026-04-09,CUST-1007,Apparel,T-Shirt,Latin America,PayPal,3,75.77,0.0,5.97,233.28,WELCOME15,
+ORD-10015,2026-02-13,CUST-1269,Books & Media,Data Engineering,North America,PayPal,5,15.97,10.0,5.06,76.93,,5.0
+ORD-10016,2026-03-24,CUST-1333,Electronics,Webcam,North America,Credit Card,5,,0.0,14.94,1918.39,WELCOME15,3.6
+ORD-10017,2026-06-24,CUST-1262,Apparel,T-Shirt,,Debit Card,3,,0.0,7.83,122.07,SAVE10,4.3
+ORD-10018,2026-06-09,CUST-1091,Fitness,Yoga Mat,Europe,Credit Card,5,173.26,10.0,6.73,786.4,VIP20,5.0
+ORD-10019,2026-05-10,CUST-1108,Fitness,Resistance Bands,North America,Bank Transfer,2,46.42,0.0,10.79,103.63,WELCOME15,5.0
+ORD-10020,2026-01-04,CUST-1177,Books & Media,Data Engineering,Europe,Credit Card,5,10.77,0.0,,56.22,WELCOME15,
+ORD-10021,2026-03-20,CUST-1139,Home & Kitchen,Blender,North America,Apple Pay,3,206.58,10.0,2.36,560.13,SAVE10,4.5
+ORD-10022,2026-04-18,CUST-1037,Apparel,Jacket,Europe,Debit Card,3,52.95,20.0,0.45,127.53,,4.3
+ORD-10023,2026-04-25,CUST-1038,Electronics  ,Webcam,Latin America,PayPal,3,609.48,15.0,8.41,1562.58,,4.4
+ORD-10024,2026-02-22,CUST-1228,Books & Media,Data Engineering,North America,PayPal,4,43.33,15.0,10.86,158.18,SAVE10,3.6
+ORD-10025,2026-06-08,CUST-1051,Books & Media,Data Engineering,North America,Credit Card,3,51.03,15.0,1.9,132.03,VIP20,3.9
+ORD-10026,2026-03-24,CUST-1019,Books & Media,Data Engineering,North America,Debit Card,2,19.1,,2.77,40.97,,4.0
+ORD-10027,2026-05-13,CUST-1015,Electronics,SSD Drive,Europe,Apple Pay,1,283.15,0.0,9.08,292.23,,3.7
+ORD-10028,2026-06-16,CUST-1291,Electronics,SSD Drive,North America,PayPal,2,296.84,0.0,,600.41,SAVE10,3.4
+ORD-10029,2026-04-15,CUST-1272,Electronics,Smartwatch,North America,Bank Transfer,5,591.11,20.0,14.44,2378.88,,4.2
+ORD-10030,2026-02-14,CUST-1167,Electronics,SSD Drive,Europe,Bank Transfer,3,324.99,0.0,11.51,986.48,VIP20,3.9
+ORD-10031,2026-02-12,CUST-1320,Apparel,T-Shirt,North America,Credit Card,2,57.95,0.0,12.34,128.24,,5.0
+ORD-10032,2026-05-18,CUST-1257,Apparel,Backpack,Europe,Bank Transfer,2,97.62,15.0,9.59,175.54,WELCOME15,3.7
+ORD-10033,2026-04-15,CUST-1048,Electronics,Webcam,Asia Pacific,Credit Card,4,416.7,0.0,13.06,1679.86,,
+ORD-10034,2026-05-10,CUST-1215,Fitness,Yoga Mat,  Europe ,Apple Pay,5,178.0,20.0,4.56,716.56,,3.7
+ORD-10035,2026-04-04,CUST-1325,Electronics,Headphones,Europe,PayPal,3,361.19,10.0,14.39,989.6,SAVE10,2.8
+ORD-10036,2026-05-12,CUST-1266,Electronics,SSD Drive,North America,,1,298.26,10.0,12.08,280.51,,4.4
+ORD-10037,2026-05-13,CUST-1193,Electronics,SSD Drive,North America,Credit Card,2,134.41,20.0,7.88,222.94,WELCOME15,5.0
+ORD-10038,2026-03-18,CUST-1222,Fitness,Dumbbell Set,Europe,Credit Card,4,217.26,10.0,17.12,799.26,,5.0
+ORD-10039,2026-06-24,CUST-1105,Electronics,Smartwatch,Asia Pacific,Credit Card,3,319.86,15.0,5.32,820.96,SAVE10,3.6
+ORD-10040,2026-01-08,CUST-1031,Fitness,Resistance Bands,North America,Debit Card,4,195.24,0.0,15.06,796.02,,
+ORD-10041,2026-02-22,CUST-1001,Fitness,Resistance Bands,North America,Credit Card,1,174.24,0.0,,190.63,SAVE10,4.0
+ORD-10042,2026-06-24,CUST-1244,Electronics,SSD Drive,Asia Pacific,Credit Card,4,558.89,0.0,14.42,2249.98,,4.3
+ORD-10043,2026-01-16,CUST-1257,Books & Media,Python Cookbook,North America,Credit Card,1,37.75,10.0,11.34,45.31,,3.8
+ORD-10044,2026-01-01,CUST-1248,Electronics,Headphones,Asia Pacific,Debit Card,2,414.98,0.0,11.09,841.05,VIP20,4.1
+ORD-10045,2026-06-07,CUST-1331,Electronics,Smartwatch,North America,Debit Card,1,322.43,10.0,11.46,301.65,WELCOME15,4.5
+ORD-10046,2026-05-05,CUST-1041,Apparel  ,Sneakers,Asia Pacific,PayPal,3,132.75,0.0,9.15,407.4,SAVE10,5.0
+ORD-10047,2026-01-28,CUST-1205,Electronics,SSD Drive,North America,PayPal,2,414.65,10.0,7.41,753.78,,3.1
+ORD-10048,2026-04-17,CUST-1228,Apparel,Backpack,,PayPal,1,45.52,5.0,10.18,53.42,,4.0
+ORD-10049,2026-05-26,CUST-1322,Apparel,Jacket,Europe,PayPal,4,94.37,0.0,9.23,386.71,SAVE10,4.3
+ORD-10050,2026-01-11,CUST-1019,Apparel,T-Shirt,Asia Pacific,Credit Card,3,8237.04,5.0,2.09,16474.08,,5.0
+ORD-10051,2026-05-08,CUST-1053,Apparel,T-Shirt,  North America ,Credit Card,2,108.61,0.0,14.89,232.11,,5.0
+ORD-10052,2026-05-19,CUST-1135,Home & Kitchen,Desk Lamp,North America,Debit Card,1,278.83,10.0,5.6,256.55,,3.1
+ORD-10053,2026-06-15,CUST-1293,Home & Kitchen,Air Fryer,North America,PayPal,1,64.25,0.0,15.05,79.3,WELCOME15,3.5
+ORD-10054,2026-03-28,CUST-1063,Fitness,Dumbbell Set,Europe,Credit Card,1,31.41,10.0,7.81,36.08,WELCOME15,3.9
+ORD-10055,2026-01-03,CUST-1295,Fitness,Resistance Bands,North America,Credit Card,1,115.49,5.0,8.88,118.6,,3.0
+ORD-10056,2026-06-08,CUST-1168,Home & Kitchen,Desk Lamp,Europe,Apple Pay,4,36.99,0.0,9.71,157.67,WELCOME15,4.5
+ORD-10057,2026-04-15,CUST-1036,Books & Media,Design Patterns,Europe,Debit Card,5,42.29,15.0,6.13,185.86,,3.8
+ORD-10058,2026-04-20,CUST-1107,Apparel,Backpack,Europe,Credit Card,5,59.34,,0.45,297.15,VIP20,4.6
+ORD-10059,2026-06-08,CUST-1316,Home & Kitchen,Desk Lamp,North America,Apple Pay,1,185.51,20.0,,159.58,,4.0
+ORD-10060,2026-04-27,CUST-1339,Home & Kitchen,Air Fryer,Asia Pacific,Bank Transfer,5,51.44,10.0,7.92,239.4,VIP20,4.4
+ORD-10061,2026-04-02,CUST-1344,Fitness,Yoga Mat,Asia Pacific,,2,86.03,0.0,0.74,172.8,,3.8
+ORD-10062,2026-02-17,CUST-1012,Apparel,Sneakers,Europe,Apple Pay,5,28.35,5.0,14.44,149.1,WELCOME15,4.7
+ORD-10063,2026-05-14,CUST-1017,Apparel,Backpack,North America,Apple Pay,1,105.02,10.0,15.58,110.1,VIP20,4.7
+ORD-10064,2026-05-17,CUST-1235,Electronics,Headphones,Asia Pacific,Credit Card,4,356.35,10.0,0.53,1283.39,,3.9
+ORD-10065,2026-01-21,CUST-1065,Electronics,Smartwatch,North America,,5,225.86,5.0,7.14,1079.98,,4.1
+ORD-10066,2026-04-07,CUST-1349,Electronics,Webcam,Asia Pacific,Apple Pay,2,649.24,0.0,7.34,1305.82,WELCOME15,4.6
+ORD-10067,2026-01-15,CUST-1006,Home & Kitchen,Desk Lamp,North America,Debit Card,3,150.2,0.0,6.58,457.18,,4.6
+ORD-10068,2026-06-26,CUST-1082,Apparel,Backpack,  North America ,PayPal,4,135.02,10.0,9.74,495.81,VIP20,4.1
+ORD-10069,2026-06-03,CUST-1054,Apparel  ,Backpack,Europe,Apple Pay,5,90.07,10.0,5.39,410.7,WELCOME15,4.8
+ORD-10070,2026-06-20,CUST-1285,Books & Media,Data Engineering,Europe,Apple Pay,2,53.11,0.0,8.57,114.79,WELCOME15,3.8
+ORD-10071,2026-05-21,CUST-1012,Fitness,Yoga Mat,North America,PayPal,4,35.89,10.0,17.2,146.4,SAVE10,4.0
+ORD-10072,2026-05-23,CUST-1039,Fitness,Resistance Bands,North America,Credit Card,1,28.43,5.0,9.29,36.3,,4.0
+ORD-10073,2026-01-28,CUST-1301,Apparel,Backpack,Asia Pacific,Credit Card,1,54.85,0.0,7.5,62.35,VIP20,
+ORD-10074,2026-04-06,CUST-1084,Electronics,Headphones,Europe,Credit Card,3,305.95,10.0,15.14,841.2,,5.0
+ORD-10075,2026-06-05,CUST-1016,Apparel,Backpack,North America,Credit Card,4,131.51,0.0,8.29,534.33,,4.2
+ORD-10076,2026-03-27,CUST-1206,Electronics,Headphones,North America,Credit Card,5,63.93,0.0,11.16,330.81,WELCOME15,5.0
+ORD-10077,2026-02-22,CUST-1159,Books & Media,Python Cookbook,Asia Pacific,PayPal,1,18.95,10.0,15.4,32.45,,4.0
+ORD-10078,2026-02-23,CUST-1111,Home & Kitchen,Blender,North America,Bank Transfer,5,104.15,10.0,10.81,479.49,,4.6
+ORD-10079,2026-02-24,CUST-1311,Electronics,SSD Drive,North America,Credit Card,1,145.12,10.0,12.75,143.36,SAVE10,5.0
+ORD-10080,2026-02-17,CUST-1347,Home & Kitchen,Espresso Maker,North America,Apple Pay,1,66.62,,17.85,81.14,,4.1
+ORD-10081,2026-05-10,CUST-1103,Home & Kitchen,Air Fryer,Asia Pacific,Bank Transfer,1,160.34,10.0,4.92,149.23,SAVE10,3.3
+ORD-10082,2026-04-22,CUST-1138,Home & Kitchen,Blender,North America,PayPal,5,81.67,15.0,4.57,351.67,,3.4
+ORD-10083,2026-06-19,CUST-1182,Home & Kitchen,Desk Lamp,Europe,Apple Pay,4,275.72,0.0,9.26,1112.14,VIP20,3.8
+ORD-10084,2026-02-17,CUST-1300,Apparel,Backpack,Asia Pacific,Credit Card,1,101.27,0.0,17.31,118.58,,5.0
+ORD-10085,2026-01-16,CUST-1274,Fitness,Yoga Mat,  Europe ,Apple Pay,2,195.06,0.0,9.31,399.43,,2.3
+ORD-10086,2026-03-19,CUST-1342,Home & Kitchen,Air Fryer,,Bank Transfer,1,227.91,0.0,3.68,231.59,WELCOME15,4.0
+ORD-10087,2026-03-11,CUST-1327,Apparel,Backpack,Asia Pacific,Credit Card,4,56.93,10.0,10.46,215.41,,
+ORD-10088,2026-01-09,CUST-1085,Apparel,Jacket,North America,Credit Card,1,34.0,0.0,12.32,46.32,,4.7
+ORD-10089,2026-01-11,CUST-1015,Electronics,Smartwatch,Asia Pacific,Credit Card,4,,0.0,9.4,678.44,SAVE10,4.2
+ORD-10090,2026-02-26,CUST-1315,Apparel,Jacket,Europe,PayPal,5,31.5,0.0,5.31,162.81,,4.2
+ORD-10091,2026-03-18,CUST-1215,Fitness,Dumbbell Set,Latin America,Credit Card,5,43.25,0.0,9.95,226.2,,3.0
+ORD-10092,2026-05-14,CUST-1141,Home & Kitchen  ,Desk Lamp,North America,Credit Card,1,241.8,5.0,13.23,242.94,,3.1
+ORD-10093,2026-03-11,CUST-1062,Books & Media,Data Engineering,North America,Debit Card,4,16.64,,1.81,58.39,,3.4
+ORD-10094,2026-04-07,CUST-1085,Apparel,Jacket,North America,Apple Pay,3,121.86,15.0,6.11,316.85,WELCOME15,5.0
+ORD-10095,2026-03-12,CUST-1046,Electronics,Headphones,Asia Pacific,Apple Pay,5,358.19,5.0,9.54,1710.94,VIP20,4.0
+ORD-10096,2026-01-30,CUST-1041,Electronics,Headphones,Europe,Debit Card,5,143.96,5.0,3.74,687.55,VIP20,
+ORD-10097,2026-06-01,CUST-1259,Fitness,Yoga Mat,Europe,PayPal,2,97.09,,3.37,187.84,,4.5
+ORD-10098,2026-04-29,CUST-1277,Apparel,Backpack,Latin America,Credit Card,1,24.11,0.0,14.3,38.41,,4.2
+ORD-10099,2026-06-08,CUST-1045,Electronics,Headphones,Europe,PayPal,5,46.4,20.0,5.06,190.66,,4.8
+ORD-10100,2026-02-24,CUST-1165,Electronics,SSD Drive,North America,Debit Card,4,238.09,10.0,8.3,865.42,SAVE10,3.2
+ORD-10101,2026-02-22,CUST-1230,Fitness,Dumbbell Set,North America,Apple Pay,2,188.43,0.0,8.09,384.95,,4.0
+ORD-10102,2026-04-17,CUST-1146,Apparel,Sneakers,  North America ,Apple Pay,5,67.18,5.0,12.96,332.06,WELCOME15,4.3
+ORD-10103,2026-01-24,CUST-1006,Home & Kitchen,Air Fryer,Europe,PayPal,2,54.46,0.0,12.01,120.93,WELCOME15,4.7
+ORD-10104,2026-06-06,CUST-1099,Apparel,Backpack,Asia Pacific,Bank Transfer,1,48.1,10.0,2.33,45.62,WELCOME15,4.0
+ORD-10105,2026-05-15,CUST-1112,Home & Kitchen,Blender,North America,PayPal,5,202.96,20.0,10.98,822.82,SAVE10,4.2
+ORD-10106,2026-03-07,CUST-1298,Fitness,Dumbbell Set,Asia Pacific,Credit Card,2,97.01,15.0,,175.9,,4.8
+ORD-10107,2026-06-21,CUST-1342,Apparel,Backpack,Europe,PayPal,3,58.76,0.0,16.43,192.71,,3.5
+ORD-10108,2026-04-25,CUST-1205,Books & Media,Design Patterns,,PayPal,4,35.1,0.0,11.61,152.01,VIP20,4.3
+ORD-10109,2026-03-23,CUST-1048,Apparel,Sneakers,Asia Pacific,Bank Transfer,2,38.46,0.0,6.05,82.97,WELCOME15,
+ORD-10110,2026-03-14,CUST-1343,Books & Media,Python Cookbook,North America,Debit Card,1,4818.14,0.0,7.61,9636.28,WELCOME15,3.8
+ORD-10111,2026-05-08,CUST-1148,Electronics,SSD Drive,Asia Pacific,Credit Card,1,580.33,,2.01,524.31,SAVE10,
+ORD-10112,2026-01-20,CUST-1341,Home & Kitchen,Espresso Maker,Asia Pacific,PayPal,3,277.95,20.0,9.3,676.38,SAVE10,4.5
+ORD-10113,2026-05-03,CUST-1145,Apparel,Sneakers,Europe,Credit Card,3,100.02,0.0,14.17,314.23,,3.6
+ORD-10114,2026-06-14,CUST-1186,Apparel,Jacket,Asia Pacific,PayPal,4,126.95,0.0,,523.62,WELCOME15,3.9
+ORD-10115,2026-05-15,CUST-1051,Electronics  ,Webcam,North America,PayPal,1,513.65,,11.74,525.39,SAVE10,4.1
+ORD-10116,2026-04-16,CUST-1176,Books & Media,Data Engineering,Europe,Bank Transfer,5,15.1,0.0,13.28,88.78,WELCOME15,4.2
+ORD-10117,2026-05-17,CUST-1061,Books & Media,Design Patterns,North America,Credit Card,3,21.46,10.0,2.14,60.08,SAVE10,3.9
+ORD-10118,2026-02-03,CUST-1305,Books & Media,Data Engineering,Latin America,Credit Card,2,45.94,0.0,7.07,98.95,,
+ORD-10119,2026-03-11,CUST-1009,Electronics,Webcam,  Europe ,Credit Card,2,489.51,5.0,9.92,939.99,VIP20,5.0
+ORD-10120,2026-03-04,CUST-1094,Electronics,SSD Drive,Europe,Credit Card,58,298.29,10.0,14.88,1088.72,,4.3
+ORD-10121,2026-04-18,CUST-1060,Home & Kitchen,Espresso Maker,Europe,Apple Pay,2,39.05,0.0,3.82,81.92,,4.5
+ORD-10122,2026-03-25,CUST-1074,Fitness,Yoga Mat,Europe,,3,27.19,0.0,10.54,92.11,SAVE10,3.6
+ORD-10123,2026-03-03,CUST-1125,Electronics,Smartwatch,Europe,Credit Card,2,126.49,15.0,5.77,220.8,,3.6
+ORD-10124,2026-01-10,CUST-1042,Electronics,SSD Drive,North America,Bank Transfer,4,,0.0,1.93,2431.73,VIP20,2.6
+ORD-10125,2026-01-12,CUST-1201,Books & Media,Design Patterns,Asia Pacific,PayPal,4,64.82,,7.22,266.5,SAVE10,3.8
+ORD-10126,2026-05-25,CUST-1044,Books & Media,Design Patterns,Latin America,PayPal,1,37.15,20.0,6.85,36.57,VIP20,3.6
+ORD-10127,2026-03-21,CUST-1324,Apparel,Jacket,North America,Bank Transfer,1,89.9,0.0,7.36,97.26,VIP20,
+ORD-10128,2026-03-05,CUST-1121,Fitness,Resistance Bands,North America,PayPal,2,131.43,5.0,11.86,261.58,,3.8
+ORD-10129,2026-05-17,CUST-1289,Apparel,T-Shirt,North America,Apple Pay,1,65.47,0.0,10.13,75.6,,4.1
+ORD-10130,2026-06-15,CUST-1013,Fitness,Yoga Mat,Europe,Credit Card,3,208.83,0.0,16.63,643.12,,4.2
+ORD-10131,2026-03-23,CUST-1115,Home & Kitchen,Blender,North America,Apple Pay,3,241.85,5.0,8.38,697.65,,4.4
+ORD-10132,2026-02-08,CUST-1337,Books & Media,Design Patterns,Europe,Credit Card,2,18.83,10.0,8.94,42.83,SAVE10,4.8
+ORD-10133,2026-04-01,CUST-1343,Books & Media,Design Patterns,Europe,Bank Transfer,1,30.6,0.0,14.6,45.2,,
+ORD-10134,2026-01-13,CUST-1306,Home & Kitchen,Blender,North America,Credit Card,3,52.55,10.0,15.08,156.97,,
+ORD-10135,2026-05-23,CUST-1161,Electronics,SSD Drive,Europe,Apple Pay,3,143.85,10.0,6.78,395.17,,4.4
+ORD-10136,2026-02-05,CUST-1341,Home & Kitchen,Blender,  North America ,Credit Card,2,110.79,0.0,17.05,238.63,VIP20,4.5
+ORD-10137,2026-02-06,CUST-1335,Electronics,Webcam,Asia Pacific,PayPal,4,304.56,0.0,0.65,1218.89,VIP20,3.5
+ORD-10138,2026-06-14,CUST-1292,Electronics  ,Headphones,North America,Debit Card,4,72.29,20.0,15.07,246.4,SAVE10,4.7
+ORD-10139,2026-01-31,CUST-1066,Electronics,Webcam,Latin America,PayPal,3,285.33,0.0,1.14,857.13,,4.8
+ORD-10140,2026-04-22,CUST-1044,Apparel,Jacket,North America,Bank Transfer,5,104.36,15.0,17.57,461.1,,3.1
+ORD-10141,2026-03-24,CUST-1126,Books & Media,Data Engineering,Europe,Bank Transfer,3,63.45,10.0,8.69,180.01,WELCOME15,4.1
+ORD-10142,2026-01-16,CUST-1072,Apparel,Jacket,North America,Apple Pay,1,,20.0,11.02,68.96,,4.5
+ORD-10143,2026-03-05,CUST-1068,Fitness,Resistance Bands,Europe,Debit Card,2,215.32,0.0,0.88,431.52,SAVE10,3.9
+ORD-10144,2026-04-28,CUST-1121,Home & Kitchen,Air Fryer,Europe,PayPal,5,74.08,15.0,11.12,325.96,SAVE10,5.0
+ORD-10145,2026-03-18,CUST-1228,Electronics,Smartwatch,Europe,Debit Card,2,273.88,10.0,,502.71,WELCOME15,5.0
+ORD-10146,2026-05-28,CUST-1181,Home & Kitchen,Espresso Maker,North America,Apple Pay,3,65.57,20.0,3.38,160.75,,3.1
+ORD-10147,2026-05-13,CUST-1223,Apparel,Backpack,Latin America,PayPal,3,76.31,0.0,1.2,230.13,,5.0
+ORD-10148,2026-05-10,CUST-1149,Electronics,Webcam,Europe,Bank Transfer,5,332.71,,14.8,1678.35,,3.9
+ORD-10149,2026-05-07,CUST-1284,Home & Kitchen,Espresso Maker,Europe,Credit Card,5,192.93,10.0,17.29,885.48,,4.5
+ORD-10150,2026-03-09,CUST-1313,Apparel,Jacket,Europe,Credit Card,4,108.91,0.0,3.57,439.21,WELCOME15,2.6
+ORD-10151,2026-02-04,CUST-1247,Electronics,Webcam,Latin America,Credit Card,1,164.59,0.0,9.53,174.12,WELCOME15,4.4
+ORD-10152,2026-05-08,CUST-1024,Electronics,SSD Drive,Europe,Credit Card,2,210.42,0.0,2.29,423.13,SAVE10,3.4
+ORD-10153,2026-03-03,CUST-1163,Apparel,Jacket,  Asia Pacific ,Bank Transfer,4,72.69,15.0,4.33,251.48,WELCOME15,4.4
+ORD-10154,2026-05-07,CUST-1082,Apparel,T-Shirt,Asia Pacific,Credit Card,2,51.28,0.0,7.9,110.46,,2.8
+ORD-10155,2026-03-21,CUST-1277,Books & Media,Data Engineering,Europe,PayPal,5,57.69,20.0,11.04,241.8,,4.1
+ORD-10156,2026-05-18,CUST-1038,Apparel,Backpack,,PayPal,1,78.31,0.0,10.23,88.54,,3.4
+ORD-10157,2026-01-24,CUST-1212,Electronics,Headphones,Asia Pacific,Debit Card,4,573.11,15.0,5.66,1954.23,,4.1
+ORD-10158,2026-04-24,CUST-1291,Fitness,Dumbbell Set,Europe,Credit Card,2,49.81,0.0,1.04,100.66,SAVE10,3.9
+ORD-10159,2026-02-23,CUST-1082,Home & Kitchen,Desk Lamp,North America,Bank Transfer,1,90.3,15.0,2.52,79.27,VIP20,3.4
+ORD-10160,2026-04-20,CUST-1292,Electronics,Smartwatch,North America,PayPal,5,306.67,0.0,13.96,1547.31,,4.2
+ORD-10161,2026-05-12,CUST-1138,Electronics  ,Webcam,Europe,Debit Card,1,68.38,0.0,9.34,77.72,SAVE10,3.7
+ORD-10162,2026-04-05,CUST-1344,Books & Media,Data Engineering,,Credit Card,2,32.55,5.0,15.51,77.35,SAVE10,3.7
+ORD-10163,2026-03-16,CUST-1064,Apparel,T-Shirt,Latin America,Credit Card,3,107.04,10.0,1.76,290.77,WELCOME15,3.2
+ORD-10164,2026-01-22,CUST-1330,Apparel,Jacket,Asia Pacific,Debit Card,2,,0.0,4.93,236.79,SAVE10,4.3
+ORD-10165,2026-03-20,CUST-1321,Apparel,Backpack,Asia Pacific,Credit Card,2,22.28,0.0,11.51,56.07,VIP20,
+ORD-10166,2026-04-07,CUST-1273,Books & Media,Data Engineering,North America,Credit Card,5,57.71,0.0,11.14,299.69,SAVE10,4.2
+ORD-10167,2026-01-30,CUST-1041,Fitness,Yoga Mat,Europe,Bank Transfer,4,123.13,10.0,14.77,458.04,VIP20,3.9
+ORD-10168,2026-05-24,CUST-1237,Electronics,Smartwatch,Europe,PayPal,3,284.04,10.0,16.44,783.35,WELCOME15,4.6
+ORD-10169,2026-03-12,CUST-1165,Home & Kitchen,Blender,Asia Pacific,Debit Card,1,,15.0,17.72,194.72,,4.1
+ORD-10170,2026-04-20,CUST-1105,Fitness,Yoga Mat,  Europe ,Bank Transfer,1,73.23,10.0,6.89,72.8,,4.3
+ORD-10171,2026-06-15,CUST-1173,Books & Media,Data Engineering,Europe,PayPal,2,55.63,0.0,3.96,115.22,,3.8
+ORD-10172,2026-03-06,CUST-1303,Electronics,Smartwatch,Asia Pacific,Credit Card,2,284.84,,0.92,456.66,,4.1
+ORD-10173,2026-03-15,CUST-1248,Books & Media,Design Patterns,North America,PayPal,5,,0.0,4.15,268.45,VIP20,3.4
+ORD-10174,2026-01-04,CUST-1122,Home & Kitchen,Air Fryer,Europe,PayPal,4,137.98,10.0,3.63,500.36,SAVE10,3.8
+ORD-10175,2026-02-22,CUST-1042,Home & Kitchen,Espresso Maker,Latin America,Debit Card,1,259.85,0.0,3.04,262.89,WELCOME15,4.9
+ORD-10176,2026-01-07,CUST-1223,Electronics,Headphones,North America,Credit Card,5,545.49,5.0,13.94,2605.02,WELCOME15,4.1
+ORD-10177,2026-05-21,CUST-1086,Home & Kitchen,Blender,Europe,Credit Card,4,142.65,0.0,14.34,584.94,,3.9
+ORD-10178,2026-05-16,CUST-1318,Books & Media,Design Patterns,Asia Pacific,Bank Transfer,2,14.28,10.0,5.54,31.24,,
+ORD-10179,2026-06-16,CUST-1236,Apparel,Backpack,North America,PayPal,3,6627.91,10.0,11.22,13255.82,,3.4
+ORD-10180,2026-05-30,CUST-1266,Home & Kitchen,Desk Lamp,Europe,Credit Card,1,44.37,0.0,7.94,52.31,SAVE10,3.9
+ORD-10181,2026-06-29,CUST-1180,Apparel,T-Shirt,Europe,Debit Card,3,78.0,5.0,10.84,233.14,VIP20,4.8
+ORD-10182,2026-03-18,CUST-1000,Apparel,T-Shirt,Europe,PayPal,5,135.39,5.0,3.26,646.36,,3.0
+ORD-10183,2026-06-24,CUST-1114,Apparel,Sneakers,Asia Pacific,Credit Card,4,87.54,0.0,16.94,367.1,WELCOME15,4.2
+ORD-10184,2026-03-30,CUST-1078,Home & Kitchen  ,Air Fryer,Asia Pacific,Credit Card,3,255.69,5.0,13.61,742.33,,2.8
+ORD-10185,2026-03-03,CUST-1326,Apparel,Sneakers,North America,PayPal,2,139.21,20.0,9.48,232.22,VIP20,2.7
+ORD-10186,2026-06-15,CUST-1094,Electronics,Smartwatch,Asia Pacific,Credit Card,3,311.08,,17.73,764.32,,4.7
+ORD-10187,2026-05-26,CUST-1044,Apparel,T-Shirt,  Europe ,PayPal,3,95.67,0.0,13.49,300.5,,3.8
+ORD-10188,2026-06-25,CUST-1229,Electronics,Webcam,Europe,Credit Card,5,504.4,5.0,0.38,2396.28,WELCOME15,3.8
+ORD-10189,2026-04-04,CUST-1154,Electronics,Webcam,,PayPal,1,58.14,15.0,2.8,52.22,,4.7
+ORD-10190,2026-05-03,CUST-1230,Electronics,Smartwatch,Asia Pacific,Credit Card,5,153.06,15.0,9.89,660.39,,4.8
+ORD-10191,2026-05-14,CUST-1123,Home & Kitchen,Espresso Maker,Latin America,PayPal,3,99.47,5.0,6.47,289.96,SAVE10,4.7
+ORD-10192,2026-02-09,CUST-1166,Home & Kitchen,Air Fryer,Europe,PayPal,1,,10.0,14.59,176.12,,4.9
+ORD-10193,2026-01-26,CUST-1070,Home & Kitchen,Desk Lamp,North America,Credit Card,2,139.36,0.0,3.18,281.9,VIP20,3.8
+ORD-10194,2026-02-05,CUST-1192,Fitness,Dumbbell Set,Latin America,Debit Card,1,17.47,10.0,17.46,33.18,WELCOME15,3.7
+ORD-10195,2026-04-30,CUST-1255,Electronics,Headphones,Europe,PayPal,5,297.44,,2.76,1415.6,,3.4
+ORD-10196,2026-06-24,CUST-1162,Books & Media,Python Cookbook,Europe,Credit Card,3,63.32,10.0,6.64,177.6,,3.0
+ORD-10197,2026-04-17,CUST-1090,Fitness,Dumbbell Set,North America,Bank Transfer,4,92.53,15.0,4.35,318.95,SAVE10,3.3
+ORD-10198,2026-03-16,CUST-1099,Home & Kitchen,Desk Lamp,North America,Credit Card,5,195.94,0.0,1.28,980.98,SAVE10,4.2
+ORD-10199,2026-02-04,CUST-1171,Apparel,Jacket,Europe,Bank Transfer,5,72.46,20.0,11.71,301.55,,4.3
+ORD-10200,2026-05-05,CUST-1097,Electronics,Smartwatch,Asia Pacific,Credit Card,1,218.39,0.0,7.94,226.33,WELCOME15,4.0
+ORD-10201,2026-03-02,CUST-1283,Electronics,Webcam,North America,PayPal,4,110.74,0.0,4.47,447.43,,4.3
+ORD-10202,2026-05-13,CUST-1329,Apparel,Backpack,Europe,Credit Card,3,80.85,0.0,7.58,250.13,,4.5
+ORD-10203,2026-06-26,CUST-1155,Electronics,SSD Drive,Asia Pacific,Credit Card,4,521.47,10.0,16.72,1894.01,VIP20,3.9
+ORD-10204,2026-04-03,CUST-1342,Home & Kitchen,Desk Lamp,  North America ,Debit Card,1,,5.0,15.17,40.05,SAVE10,3.3
+ORD-10205,2026-04-09,CUST-1175,Apparel,Jacket,North America,Debit Card,1,50.43,5.0,1.63,49.54,,4.5
+ORD-10206,2026-06-05,CUST-1341,Fitness,Resistance Bands,Europe,Bank Transfer,2,106.89,0.0,15.4,229.18,,3.9
+ORD-10207,2026-04-02,CUST-1124,Electronics  ,Webcam,North America,Credit Card,2,166.11,10.0,3.26,302.26,,4.4
+ORD-10208,2026-01-08,CUST-1013,Apparel,Sneakers,Europe,Credit Card,4,122.02,5.0,3.85,467.53,,3.4
+ORD-10209,2026-02-10,CUST-1249,Apparel,T-Shirt,North America,Apple Pay,1,33.95,15.0,16.86,45.72,VIP20,3.8
+ORD-10210,2026-03-04,CUST-1092,Fitness,Dumbbell Set,North America,PayPal,2,124.32,0.0,11.04,259.68,,4.6
+ORD-10211,2026-06-14,CUST-1118,Electronics,SSD Drive,North America,Credit Card,1,64.85,0.0,3.47,68.32,,4.2
+ORD-10212,2026-01-09,CUST-1110,Apparel,Sneakers,North America,Credit Card,1,110.31,20.0,16.71,104.96,,3.9
+ORD-10213,2026-05-18,CUST-1033,Books & Media,Data Engineering,,Bank Transfer,4,33.89,10.0,14.52,136.52,VIP20,
+ORD-10214,2026-05-25,CUST-1034,Fitness,Dumbbell Set,North America,PayPal,4,,10.0,14.39,93.63,VIP20,3.5
+ORD-10215,2026-01-09,CUST-1312,Electronics,SSD Drive,North America,PayPal,3,205.45,0.0,7.65,624.0,,4.3
+ORD-10216,2026-05-19,CUST-1144,Apparel,Backpack,Europe,Credit Card,2,49.4,5.0,2.73,96.59,,3.8
+ORD-10217,2026-06-16,CUST-1286,Books & Media,Design Patterns,Latin America,Apple Pay,2,63.22,15.0,2.56,110.03,WELCOME15,4.8
+ORD-10218,2026-03-02,CUST-1023,Home & Kitchen,Air Fryer,Latin America,Credit Card,2,167.48,10.0,1.06,302.52,SAVE10,4.9
+ORD-10219,2026-02-16,CUST-1251,Apparel,Sneakers,Europe,Credit Card,2,132.32,15.0,3.35,228.29,VIP20,3.6
+ORD-10220,2026-05-19,CUST-1039,Apparel,Sneakers,North America,Debit Card,1,73.55,15.0,8.68,71.2,,5.0
+ORD-10221,2026-04-10,CUST-1246,Fitness,Dumbbell Set,  North America ,Credit Card,5,107.75,0.0,3.42,542.17,VIP20,4.2
+ORD-10222,2026-06-09,CUST-1047,Electronics,Webcam,Europe,Credit Card,1,441.55,0.0,17.1,458.65,VIP20,4.2
+ORD-10223,2026-04-30,CUST-1091,Apparel,Backpack,Europe,Credit Card,2,25.4,0.0,4.58,55.38,,
+ORD-10224,2026-02-17,CUST-1318,Home & Kitchen,Air Fryer,North America,PayPal,2,221.14,0.0,10.58,452.86,SAVE10,4.0
+ORD-10225,2026-03-21,CUST-1263,Books & Media,Python Cookbook,Europe,Apple Pay,1,64.27,5.0,1.67,62.73,,4.2
+ORD-10226,2026-04-05,CUST-1194,Apparel,Jacket,Asia Pacific,PayPal,4,92.72,10.0,15.16,348.95,SAVE10,4.4
+ORD-10227,2026-02-25,CUST-1310,Electronics,Headphones,Europe,PayPal,5,158.8,0.0,12.67,806.67,VIP20,3.5
+ORD-10228,2026-04-20,CUST-1254,Books & Media,Data Engineering,North America,Debit Card,1,48.95,10.0,5.54,49.6,SAVE10,3.8
+ORD-10229,2026-06-07,CUST-1182,Electronics,SSD Drive,Asia Pacific,Debit Card,1,502.68,5.0,8.75,486.3,,
+ORD-10230,2026-05-18,CUST-1061,Apparel  ,Sneakers,Asia Pacific,Debit Card,3,27.61,0.0,3.25,86.08,WELCOME15,
+ORD-10231,2026-02-22,CUST-1073,Books & Media,Design Patterns,Latin America,Credit Card,3,13.68,0.0,1.44,42.48,WELCOME15,2.1
+ORD-10232,2026-05-13,CUST-1303,Electronics,Headphones,Europe,PayPal,3,272.92,15.0,2.49,698.44,WELCOME15,4.5
+ORD-10233,2026-01-02,CUST-1301,Apparel,T-Shirt,North America,Credit Card,3,26.43,10.0,5.19,76.55,,4.8
+ORD-10234,2026-05-19,CUST-1171,Books & Media,Data Engineering,North America,Credit Card,1,56.95,0.0,9.87,66.82,,3.9
+ORD-10235,2026-01-21,CUST-1092,Apparel,Backpack,North America,Bank Transfer,5,24.31,5.0,15.95,131.42,,4.5
+ORD-10236,2026-06-05,CUST-1305,Apparel,Jacket,Europe,PayPal,2,57.88,0.0,4.52,120.28,,4.6
+ORD-10237,2026-01-21,CUST-1345,Home & Kitchen,Desk Lamp,Asia Pacific,Bank Transfer,1,83.28,,0.16,83.44,WELCOME15,
+ORD-10238,2026-02-25,CUST-1090,Electronics,Smartwatch,  North America ,PayPal,4,502.43,0.0,0.2,2009.92,,3.5
+ORD-10239,2026-03-12,CUST-1194,Electronics,Webcam,Europe,PayPal,1,524.32,10.0,16.07,487.96,,2.7
+ORD-10240,2026-06-15,CUST-1082,Apparel,Backpack,Latin America,Apple Pay,2,136.9,0.0,9.67,283.47,VIP20,5.0
+ORD-10241,2026-01-28,CUST-1024,Home & Kitchen,Espresso Maker,Latin America,Credit Card,1,73.08,10.0,1.74,67.51,SAVE10,2.5
+ORD-10242,2026-06-15,CUST-1205,Home & Kitchen,Blender,Asia Pacific,Bank Transfer,4,207.33,5.0,5.8,793.65,SAVE10,3.8
+ORD-10243,2026-03-02,CUST-1017,Home & Kitchen,Air Fryer,Asia Pacific,Debit Card,3,63.38,0.0,9.71,199.85,SAVE10,3.4
+ORD-10244,2026-05-24,CUST-1212,Apparel,Backpack,Europe,PayPal,3,105.87,10.0,14.22,300.07,SAVE10,4.6
+ORD-10245,2026-02-02,CUST-1289,Electronics,Headphones,Europe,Bank Transfer,2,455.83,0.0,10.66,922.32,,3.2
+ORD-10246,2026-02-17,CUST-1050,Home & Kitchen,Blender,North America,PayPal,3,244.94,,9.36,670.7,,3.9
+ORD-10247,2026-01-07,CUST-1270,Electronics,Headphones,Latin America,PayPal,2,187.08,0.0,6.09,380.25,,
+ORD-10248,2026-06-17,CUST-1193,Books & Media,Python Cookbook,Europe,Debit Card,1,32.12,0.0,16.62,48.74,,4.6
+ORD-10249,2026-05-09,CUST-1329,Electronics,Webcam,Europe,Credit Card,5,458.22,20.0,14.92,1847.8,,3.9
+ORD-10250,2026-05-07,CUST-1051,Fitness,Yoga Mat,,PayPal,3,101.05,0.0,1.74,304.89,VIP20,3.3
+ORD-10251,2026-02-22,CUST-1319,Electronics,SSD Drive,North America,Credit Card,3,385.81,0.0,11.27,1168.7,,3.9
+ORD-10252,2026-01-07,CUST-1273,Fitness,Resistance Bands,Europe,,5,146.04,10.0,0.3,657.48,WELCOME15,3.6
+ORD-10253,2026-01-25,CUST-1339,Apparel  ,Sneakers,Europe,PayPal,1,71.31,0.0,4.5,75.81,SAVE10,4.2
+ORD-10254,2026-02-28,CUST-1008,Electronics,Webcam,North America,PayPal,2,347.06,10.0,17.1,641.81,,5.0
+ORD-10255,2026-05-02,CUST-1014,Electronics,Smartwatch,  North America ,PayPal,3,455.38,10.0,9.3,1238.83,VIP20,4.0
+ORD-10256,2026-03-08,CUST-1243,Electronics,Smartwatch,Latin America,Credit Card,4,382.34,10.0,,1391.3,WELCOME15,3.0
+ORD-10257,2026-03-05,CUST-1117,Books & Media,Design Patterns,Latin America,Credit Card,1,55.99,0.0,3.5,59.49,,3.9
+ORD-10258,2026-05-28,CUST-1031,Electronics,Headphones,Europe,Apple Pay,3,585.34,10.0,2.24,1582.66,VIP20,3.6
+ORD-10259,2026-03-30,CUST-1214,Apparel,Backpack,,Credit Card,5,99.42,5.0,13.56,485.81,VIP20,4.0
+ORD-10260,2026-01-16,CUST-1069,Electronics,SSD Drive,North America,Bank Transfer,4,540.65,5.0,,2068.38,WELCOME15,2.7
+ORD-10261,2026-06-12,CUST-1196,Books & Media,Python Cookbook,Latin America,Bank Transfer,5,62.78,0.0,16.77,330.67,,4.3
+ORD-10262,2026-05-06,CUST-1162,Apparel,Jacket,North America,Credit Card,2,78.58,,11.34,144.93,WELCOME15,3.6
+ORD-10263,2026-02-17,CUST-1255,Electronics,Headphones,North America,Apple Pay,5,504.79,5.0,15.53,2413.28,VIP20,4.3
+ORD-10264,2026-01-13,CUST-1138,Books & Media,Data Engineering,Asia Pacific,Debit Card,4,33.11,15.0,13.4,125.97,WELCOME15,5.0
+ORD-10265,2026-02-02,CUST-1313,Home & Kitchen,Desk Lamp,North America,Bank Transfer,1,124.31,0.0,4.43,128.74,VIP20,3.5
+ORD-10266,2026-02-25,CUST-1165,Electronics,Webcam,Europe,PayPal,3,315.6,0.0,8.49,955.29,SAVE10,4.2
+ORD-10267,2026-04-30,CUST-1083,Books & Media,Design Patterns,North America,Apple Pay,4,56.95,0.0,10.49,238.29,VIP20,5.0
+ORD-10268,2026-03-31,CUST-1286,Home & Kitchen,Espresso Maker,Europe,Debit Card,2,120.38,15.0,17.77,222.42,,4.7
+ORD-10269,2026-04-11,CUST-1312,Electronics,SSD Drive,Asia Pacific,Apple Pay,2,367.31,0.0,14.62,749.24,,5.0
+ORD-10270,2026-01-06,CUST-1176,Electronics,Smartwatch,Europe,Debit Card,1,194.59,0.0,2.51,197.1,WELCOME15,
+ORD-10271,2026-03-19,CUST-1274,Fitness,Dumbbell Set,Europe,PayPal,1,180.53,0.0,7.39,187.92,,3.2
+ORD-10272,2026-04-10,CUST-1063,Electronics,Headphones,  Asia Pacific ,Credit Card,2,225.75,5.0,6.01,434.93,,4.5
+ORD-10273,2026-06-04,CUST-1072,Home & Kitchen,Air Fryer,Europe,Credit Card,4,239.86,0.0,13.77,973.21,WELCOME15,3.7
+ORD-10274,2026-04-13,CUST-1304,Electronics,SSD Drive,North America,Credit Card,3,483.03,15.0,1.45,1233.18,,3.9
+ORD-10275,2026-01-05,CUST-1155,Home & Kitchen,Desk Lamp,Europe,PayPal,4,259.13,0.0,5.68,1042.2,,5.0
+ORD-10276,2026-02-09,CUST-1227,Home & Kitchen  ,Espresso Maker,Latin America,Credit Card,5,228.27,15.0,0.88,971.03,,3.4
+ORD-10277,2026-02-26,CUST-1240,Apparel,Jacket,North America,Credit Card,2,30.61,10.0,6.33,61.43,WELCOME15,4.3
+ORD-10278,2026-05-26,CUST-1219,Home & Kitchen,Desk Lamp,North America,Bank Transfer,5,41.39,10.0,17.79,204.04,,3.9
+ORD-10279,2026-04-20,CUST-1115,Apparel,T-Shirt,Asia Pacific,Debit Card,4,78.08,0.0,10.73,323.05,,3.0
+ORD-10280,2026-03-21,CUST-1098,Home & Kitchen,Blender,North America,Credit Card,1,247.3,10.0,0.72,223.29,,3.1
+ORD-10281,2026-06-25,CUST-1162,Home & Kitchen,Air Fryer,Latin America,Credit Card,3,197.22,0.0,17.21,608.87,SAVE10,3.8
+ORD-10282,2026-05-17,CUST-1227,Electronics,SSD Drive,Asia Pacific,Credit Card,5,317.99,5.0,14.88,1525.33,,4.0
+ORD-10283,2026-05-17,CUST-1081,Electronics,Webcam,North America,Apple Pay,2,306.96,0.0,4.42,618.34,,4.6
+ORD-10284,2026-04-07,CUST-1231,Electronics,Headphones,North America,Credit Card,4,305.95,15.0,5.78,1046.01,VIP20,3.6
+ORD-10285,2026-03-16,CUST-1143,Apparel,Jacket,Europe,Credit Card,4,82.08,0.0,1.88,330.2,,4.9
+ORD-10286,2026-06-15,CUST-1096,Home & Kitchen,Air Fryer,North America,PayPal,5,140.1,0.0,4.49,704.99,SAVE10,3.8
+ORD-10287,2026-03-26,CUST-1008,Apparel,Sneakers,North America,Credit Card,3,29.42,5.0,5.92,89.77,VIP20,3.1
+ORD-10288,2026-04-08,CUST-1341,Fitness,Dumbbell Set,North America,Credit Card,1,216.16,10.0,10.99,205.53,VIP20,3.6
+ORD-10289,2026-03-28,CUST-1338,Electronics,SSD Drive,  Europe ,Credit Card,4,608.4,0.0,17.95,2451.55,WELCOME15,4.1
+ORD-10290,2026-01-22,CUST-1085,Electronics,Smartwatch,Europe,Apple Pay,5,135.26,5.0,12.12,654.6,,4.1
+ORD-10291,2026-04-19,CUST-1239,Books & Media,Design Patterns,Asia Pacific,Debit Card,1,,0.0,12.13,22.54,WELCOME15,3.2
+ORD-10292,2026-06-16,CUST-1112,Home & Kitchen,Air Fryer,Asia Pacific,PayPal,2,4476.44,5.0,15.87,8952.88,,2.9
+ORD-10293,2026-04-30,CUST-1113,Electronics,SSD Drive,North America,Debit Card,2,179.6,15.0,3.04,308.36,SAVE10,4.4
+ORD-10294,2026-05-24,CUST-1054,Books & Media,Data Engineering,Asia Pacific,Credit Card,5,52.72,0.0,16.44,280.04,,3.6
+ORD-10295,2026-01-21,CUST-1112,Electronics,Smartwatch,Latin America,Apple Pay,2,631.73,0.0,10.66,1274.12,VIP20,3.6
+ORD-10296,2026-06-18,CUST-1228,Apparel,Jacket,North America,PayPal,3,97.4,0.0,16.75,308.95,WELCOME15,3.4
+ORD-10297,2026-02-04,CUST-1021,Home & Kitchen,Espresso Maker,Asia Pacific,PayPal,4,93.78,0.0,10.91,386.03,VIP20,3.5
+ORD-10298,2026-06-06,CUST-1229,Home & Kitchen,Blender,Europe,Apple Pay,1,234.05,0.0,9.88,243.93,,3.3
+ORD-10299,2026-01-13,CUST-1206,Electronics  ,SSD Drive,North America,Bank Transfer,5,404.43,0.0,13.42,2035.57,,3.9
+ORD-10300,2026-04-06,CUST-1331,Electronics,Smartwatch,Asia Pacific,Credit Card,1,583.03,10.0,12.57,537.3,,4.7
+ORD-10301,2026-02-01,CUST-1093,Electronics,Webcam,North America,Credit Card,2,494.11,5.0,10.27,949.08,VIP20,4.3
+ORD-10302,2026-01-27,CUST-1216,Books & Media,Data Engineering,North America,Apple Pay,4,13.55,0.0,4.14,58.34,,3.7
+ORD-10303,2026-03-12,CUST-1161,Electronics,Smartwatch,Europe,Credit Card,1,604.19,10.0,8.05,551.82,WELCOME15,3.3
+ORD-10304,2026-04-20,CUST-1053,Home & Kitchen,Desk Lamp,North America,Bank Transfer,5,47.17,10.0,14.09,226.36,WELCOME15,3.9
+ORD-10305,2026-01-13,CUST-1063,Electronics,Webcam,Europe,PayPal,2,192.91,15.0,6.73,334.68,,3.7
+ORD-10306,2026-01-03,CUST-1213,Home & Kitchen,Espresso Maker,  North America ,Debit Card,3,232.47,10.0,15.64,643.31,SAVE10,3.9
+ORD-10307,2026-04-08,CUST-1158,Home & Kitchen,Blender,North America,Credit Card,2,192.1,10.0,13.7,359.48,VIP20,3.8
+ORD-10308,2026-06-12,CUST-1136,Home & Kitchen,Blender,Asia Pacific,Debit Card,5,241.37,20.0,8.38,973.86,WELCOME15,3.7
+ORD-10309,2026-01-11,CUST-1226,Electronics,Headphones,Latin America,Credit Card,1,625.42,10.0,11.54,574.42,,3.3
+ORD-10310,2026-03-27,CUST-1235,Electronics,Headphones,North America,Credit Card,5,475.25,10.0,8.12,2146.74,,
+ORD-10311,2026-05-04,CUST-1045,Electronics,SSD Drive,North America,Credit Card,2,245.41,5.0,3.43,469.71,WELCOME15,3.6
+ORD-10312,2026-04-02,CUST-1019,Home & Kitchen,Desk Lamp,Europe,Debit Card,5,47.37,0.0,12.98,249.83,,5.0
+ORD-10313,2026-03-15,CUST-1249,Books & Media,Data Engineering,North America,Credit Card,2,64.78,0.0,14.89,144.45,SAVE10,
+ORD-10314,2026-03-28,CUST-1019,Books & Media,Data Engineering,North America,PayPal,1,29.46,0.0,3.35,32.81,,4.4
+ORD-10315,2026-01-12,CUST-1065,Fitness,Dumbbell Set,Latin America,Debit Card,2,44.23,10.0,10.81,90.42,SAVE10,4.9
+ORD-10316,2026-03-03,CUST-1127,Electronics,SSD Drive,Latin America,Apple Pay,4,475.01,20.0,12.2,1532.23,,4.7
+ORD-10317,2026-06-28,CUST-1302,Electronics,Headphones,Latin America,Credit Card,3,342.37,0.0,1.04,1028.15,SAVE10,5.0
+ORD-10318,2026-05-17,CUST-1032,Electronics,Webcam,North America,Credit Card,2,379.83,10.0,11.66,695.35,,4.7
+ORD-10319,2026-06-02,CUST-1021,Electronics,Webcam,Asia Pacific,Debit Card,5,599.59,10.0,16.71,2714.87,WELCOME15,4.2
+ORD-10320,2026-06-03,CUST-1004,Electronics,SSD Drive,North America,Apple Pay,1,523.34,5.0,2.64,499.81,,3.6
+ORD-10321,2026-05-22,CUST-1068,Apparel,Jacket,North America,Bank Transfer,2,110.71,10.0,2.5,201.78,VIP20,3.6
+ORD-10322,2026-01-03,CUST-1099,Home & Kitchen  ,Air Fryer,Europe,Credit Card,3,155.72,0.0,2.96,470.12,WELCOME15,4.6
+ORD-10323,2026-06-08,CUST-1280,Apparel,T-Shirt,  Asia Pacific ,PayPal,2,130.14,0.0,2.07,262.35,WELCOME15,
+ORD-10324,2026-02-19,CUST-1108,Books & Media,Data Engineering,Latin America,PayPal,3,24.9,5.0,0.67,71.63,,3.2
+ORD-10325,2026-01-12,CUST-1267,Home & Kitchen,Espresso Maker,North America,Apple Pay,1,40.52,5.0,6.1,44.59,,3.6
+ORD-10326,2026-04-10,CUST-1186,Fitness,Yoga Mat,Latin America,PayPal,1,146.54,10.0,12.67,144.56,VIP20,5.0
+ORD-10327,2026-05-31,CUST-1147,Apparel,Backpack,Europe,Credit Card,1,51.63,0.0,3.43,55.06,SAVE10,4.2
+ORD-10328,2026-01-02,CUST-1173,Electronics,Headphones,North America,Apple Pay,3,395.31,5.0,8.77,1135.4,,4.3
+ORD-10329,2026-03-02,CUST-1008,Apparel,Jacket,Latin America,Credit Card,1,49.22,20.0,12.94,52.32,WELCOME15,3.2
+ORD-10330,2026-03-29,CUST-1035,Home & Kitchen,Air Fryer,Latin America,Debit Card,1,162.88,10.0,5.25,151.84,,3.4
+ORD-10331,2026-02-06,CUST-1297,Electronics,SSD Drive,North America,PayPal,2,473.15,15.0,10.88,815.23,SAVE10,4.3
+ORD-10332,2026-02-03,CUST-1309,Apparel,T-Shirt,Latin America,Credit Card,2,21.2,0.0,6.6,49.0,,
+ORD-10333,2026-03-23,CUST-1206,Apparel,Backpack,North America,Bank Transfer,3,37.23,0.0,9.05,120.74,SAVE10,3.6
+ORD-10334,2026-02-23,CUST-1168,Books & Media,Data Engineering,North America,Credit Card,2,12.13,0.0,8.92,33.18,,3.9
+ORD-10335,2026-05-05,CUST-1226,Home & Kitchen,Espresso Maker,North America,Credit Card,4,172.97,5.0,5.66,662.95,WELCOME15,3.5
+ORD-10336,2026-05-11,CUST-1320,Electronics,Smartwatch,Asia Pacific,Credit Card,3,562.37,0.0,9.13,1696.24,,4.3
+ORD-10337,2026-04-12,CUST-1330,Apparel,Sneakers,North America,Bank Transfer,5,130.53,5.0,3.65,623.67,,3.9
+ORD-10338,2026-06-05,CUST-1038,Apparel,Jacket,North America,Apple Pay,2,136.84,0.0,13.33,287.01,,4.7
+ORD-10339,2026-05-27,CUST-1088,Home & Kitchen,Air Fryer,North America,Bank Transfer,4,157.04,,15.8,549.74,VIP20,4.0
+ORD-10340,2026-04-22,CUST-1275,Apparel,T-Shirt,  Europe ,Credit Card,1,80.36,0.0,5.39,85.75,SAVE10,3.1
+ORD-10341,2026-03-05,CUST-1307,Electronics,Headphones,Asia Pacific,Credit Card,5,443.7,,2.78,2221.28,,3.6
+ORD-10342,2026-01-28,CUST-1112,Fitness,Dumbbell Set,Europe,PayPal,5,216.84,0.0,1.37,1085.57,VIP20,3.5
+ORD-10343,2026-01-27,CUST-1264,Electronics,Webcam,North America,Credit Card,3,69.46,0.0,15.82,224.2,,4.4
+ORD-10344,2026-04-25,CUST-1315,Apparel,Backpack,Asia Pacific,PayPal,5,18.12,0.0,17.84,108.44,WELCOME15,3.5
+ORD-10345,2026-01-17,CUST-1105,Electronics  ,Headphones,Europe,Apple Pay,4,49.06,0.0,13.52,209.76,VIP20,3.1
+ORD-10346,2026-05-05,CUST-1318,Apparel,Backpack,Europe,PayPal,5,85.38,0.0,9.95,436.85,VIP20,2.9
+ORD-10347,2026-02-05,CUST-1261,Fitness,Yoga Mat,Europe,Apple Pay,3,186.86,5.0,12.6,545.15,WELCOME15,3.9
+ORD-10348,2026-04-13,CUST-1265,Electronics,Webcam,Europe,Credit Card,3,562.86,,2.32,1522.04,,3.4
+ORD-10349,2026-01-06,CUST-1283,Apparel,Sneakers,Europe,PayPal,5,18.08,10.0,12.93,94.29,VIP20,5.0
+ORD-10350,2026-06-10,CUST-1060,Home & Kitchen,Air Fryer,Latin America,Apple Pay,2,276.89,20.0,16.54,459.56,,3.3
+ORD-10351,2026-06-28,CUST-1053,Home & Kitchen,Blender,Europe,Bank Transfer,4,50.29,0.0,9.11,210.27,,5.0
+ORD-10352,2026-02-23,CUST-1207,Books & Media,Design Patterns,North America,Credit Card,3,36.04,0.0,12.69,120.81,,5.0
+ORD-10353,2026-04-28,CUST-1349,Electronics,Headphones,Asia Pacific,,2,580.96,0.0,5.94,1167.86,,4.5
+ORD-10354,2026-01-08,CUST-1324,Electronics,Headphones,Asia Pacific,PayPal,5,253.14,5.0,5.26,1207.67,,
+ORD-10355,2026-02-27,CUST-1169,Home & Kitchen,Air Fryer,Asia Pacific,PayPal,3,255.36,0.0,17.52,783.6,SAVE10,4.8
+ORD-10356,2026-04-18,CUST-1089,Books & Media,Data Engineering,Asia Pacific,Credit Card,2,26.89,0.0,5.8,59.58,VIP20,5.0
+ORD-10357,2026-06-11,CUST-1169,Books & Media,Data Engineering,  Asia Pacific ,Apple Pay,1,32.09,10.0,16.47,45.35,SAVE10,4.3
+ORD-10358,2026-03-27,CUST-1153,Books & Media,Python Cookbook,Asia Pacific,Credit Card,2,54.33,0.0,0.8,109.46,WELCOME15,4.4
+ORD-10359,2026-02-14,CUST-1079,Apparel,Sneakers,Europe,Credit Card,1,,0.0,2.58,134.72,WELCOME15,3.6
+ORD-10360,2026-03-05,CUST-1337,Home & Kitchen,Air Fryer,Europe,Bank Transfer,2,177.46,10.0,6.58,326.01,WELCOME15,4.5
+ORD-10361,2026-02-07,CUST-1066,Home & Kitchen,Espresso Maker,Europe,Bank Transfer,2,194.46,5.0,15.93,385.4,SAVE10,4.0
+ORD-10362,2026-01-14,CUST-1187,Electronics,SSD Drive,Europe,Credit Card,5,401.36,0.0,14.8,2021.6,,4.8
+ORD-10363,2026-02-12,CUST-1300,Electronics,Webcam,Asia Pacific,Credit Card,1,76.34,10.0,6.3,75.01,VIP20,
+ORD-10364,2026-06-10,CUST-1020,Apparel,Backpack,North America,Credit Card,2,56.75,0.0,2.85,116.35,,4.2
+ORD-10365,2026-03-02,CUST-1201,Electronics,SSD Drive,Asia Pacific,Apple Pay,5,190.49,0.0,3.8,956.25,SAVE10,4.2
+ORD-10366,2026-06-16,CUST-1018,Apparel,Backpack,North America,Credit Card,4,114.46,15.0,5.8,394.96,,4.5
+ORD-10367,2026-03-08,CUST-1133,Home & Kitchen,Espresso Maker,Europe,PayPal,1,69.59,0.0,6.26,75.85,VIP20,
+ORD-10368,2026-04-17,CUST-1150,Electronics  ,Headphones,North America,PayPal,4,499.93,0.0,5.39,2005.11,SAVE10,3.9
+ORD-10369,2026-02-13,CUST-1256,Fitness,Yoga Mat,Europe,Apple Pay,2,27.47,0.0,5.96,60.9,,3.8
+ORD-10370,2026-03-15,CUST-1166,Books & Media,Data Engineering,Latin America,Apple Pay,4,56.87,15.0,13.14,206.5,,5.0
+ORD-10371,2026-04-20,CUST-1264,Home & Kitchen,Desk Lamp,Asia Pacific,PayPal,3,233.49,10.0,17.31,647.73,SAVE10,5.0
+ORD-10372,2026-03-27,CUST-1154,Fitness,Yoga Mat,Europe,PayPal,5,49.29,,4.59,201.75,,4.4
+ORD-10373,2026-06-04,CUST-1070,Electronics,Smartwatch,Asia Pacific,PayPal,1,99.53,10.0,4.5,94.08,,4.5
+ORD-10374,2026-02-20,CUST-1057,Electronics,Webcam,  Europe ,Apple Pay,3,326.08,0.0,4.71,982.95,WELCOME15,4.6
+ORD-10375,2026-02-10,CUST-1220,Fitness,Dumbbell Set,North America,Credit Card,2,26.97,10.0,9.23,57.78,WELCOME15,4.6
+ORD-10376,2026-04-22,CUST-1336,Fitness,Dumbbell Set,Asia Pacific,Bank Transfer,5,177.45,5.0,12.68,855.57,SAVE10,4.1
+ORD-10377,2026-04-05,CUST-1244,Electronics,Smartwatch,Latin America,Credit Card,5,362.51,20.0,17.28,1467.32,,3.6
+ORD-10378,2026-03-30,CUST-1095,Electronics,Webcam,,Credit Card,2,385.21,10.0,11.68,705.06,SAVE10,4.7
+ORD-10379,2026-05-22,CUST-1279,Electronics,Smartwatch,North America,Credit Card,2,57.19,0.0,11.99,126.37,WELCOME15,
+ORD-10380,2026-01-15,CUST-1294,Home & Kitchen,Blender,Europe,Credit Card,1,133.17,0.0,7.7,140.87,,4.7
+ORD-10381,2026-01-24,CUST-1218,Books & Media,Python Cookbook,Europe,Credit Card,4,49.76,,4.87,193.96,,3.7
+ORD-10382,2026-06-27,CUST-1099,Apparel,Sneakers,Europe,PayPal,4,53.42,0.0,12.34,226.02,VIP20,3.8
+ORD-10383,2026-04-25,CUST-1099,Home & Kitchen,Blender,Europe,PayPal,4,269.45,5.0,13.18,1037.09,SAVE10,2.9
+ORD-10384,2026-01-27,CUST-1028,Apparel,T-Shirt,North America,Credit Card,2,91.67,0.0,14.48,197.82,VIP20,
+ORD-10385,2026-01-01,CUST-1163,Apparel,Backpack,Europe,Credit Card,1,133.81,0.0,10.15,143.96,,2.9
+ORD-10386,2026-01-29,CUST-1146,Apparel,Backpack,North America,Credit Card,2,139.88,0.0,0.03,279.79,,3.9
+ORD-10387,2026-01-16,CUST-1089,Home & Kitchen,Desk Lamp,Asia Pacific,PayPal,5,273.41,0.0,17.76,1384.81,VIP20,4.8
+ORD-10388,2026-01-07,CUST-1067,Electronics,SSD Drive,Europe,PayPal,4,604.39,,5.6,2181.4,,4.1
+ORD-10389,2026-03-24,CUST-1286,Electronics,Webcam,Asia Pacific,PayPal,5,271.49,10.0,,1236.34,,4.3
+ORD-10390,2026-06-15,CUST-1150,Apparel,Jacket,Asia Pacific,Credit Card,3,66.3,0.0,9.34,208.24,,4.4
+ORD-10391,2026-05-15,CUST-1318,Electronics  ,SSD Drive,  North America ,Debit Card,5,170.45,5.0,9.66,819.3,SAVE10,4.1
+ORD-10392,2026-02-22,CUST-1032,Home & Kitchen,Blender,,Credit Card,3,150.25,0.0,6.17,456.92,,5.0
+ORD-10393,2026-05-14,CUST-1103,Electronics,SSD Drive,North America,PayPal,1,152.58,15.0,3.78,133.47,,4.2
+ORD-10394,2026-01-24,CUST-1138,Apparel,Sneakers,Latin America,Apple Pay,5,26.41,5.0,17.8,143.25,SAVE10,5.0
+ORD-10395,2026-04-30,CUST-1050,Apparel,T-Shirt,Asia Pacific,Credit Card,1,60.07,0.0,8.96,69.03,SAVE10,3.4
+ORD-10396,2026-04-28,CUST-1228,Fitness,Dumbbell Set,Europe,Credit Card,1,30.65,0.0,0.99,31.64,,3.5
+ORD-10397,2026-01-25,CUST-1348,Electronics,Webcam,Europe,Credit Card,3,270.11,0.0,,814.29,VIP20,3.2
+ORD-10398,2026-06-02,CUST-1063,Fitness,Dumbbell Set,North America,Credit Card,3,63.73,0.0,1.71,192.9,SAVE10,3.1
+ORD-10399,2026-05-24,CUST-1214,Home & Kitchen,Air Fryer,Asia Pacific,Credit Card,2,160.91,0.0,8.92,330.74,WELCOME15,4.0
+ORD-10400,2026-05-27,CUST-1252,Electronics,SSD Drive,Latin America,Credit Card,1,386.91,5.0,4.51,372.07,WELCOME15,4.8
+ORD-10401,2026-05-06,CUST-1316,Electronics,SSD Drive,North America,Debit Card,1,526.86,20.0,11.74,433.23,,5.0
+ORD-10402,2026-05-28,CUST-1287,Apparel,Jacket,Europe,PayPal,2,33.13,0.0,5.64,71.9,SAVE10,4.2
+ORD-10403,2026-03-03,CUST-1251,Apparel,T-Shirt,North America,Debit Card,4,,0.0,4.35,310.87,SAVE10,4.9
+ORD-10404,2026-02-25,CUST-1280,Fitness,Yoga Mat,Europe,PayPal,4,184.78,15.0,5.27,633.52,VIP20,4.0
+ORD-10405,2026-05-13,CUST-1063,Fitness,Resistance Bands,North America,PayPal,4,39.35,10.0,5.06,146.72,,3.7
+ORD-10406,2026-03-20,CUST-1157,Apparel,Sneakers,Europe,Credit Card,4,21.55,0.0,11.69,97.89,,3.6
+ORD-10407,2026-01-05,CUST-1062,Apparel,Sneakers,Asia Pacific,Credit Card,2,83.9,20.0,9.71,143.95,,4.6
+ORD-10408,2026-01-27,CUST-1316,Electronics,Webcam,  Asia Pacific ,Credit Card,4,177.66,,10.64,721.28,,5.0
+ORD-10409,2026-01-10,CUST-1181,Apparel,T-Shirt,Europe,Credit Card,4,128.7,0.0,12.82,527.62,VIP20,4.3
+ORD-10410,2026-03-05,CUST-1169,Apparel,T-Shirt,Asia Pacific,PayPal,5,,0.0,10.61,569.01,,3.6
+ORD-10411,2026-05-26,CUST-1318,Fitness,Dumbbell Set,Asia Pacific,Credit Card,4,219.28,0.0,9.34,886.46,,3.7
+ORD-10412,2026-01-15,CUST-1278,Home & Kitchen,Blender,Europe,PayPal,4,153.4,0.0,,622.65,WELCOME15,3.5
+ORD-10413,2026-01-18,CUST-1145,Apparel,Jacket,North America,Credit Card,3,75.88,0.0,0.56,228.2,SAVE10,4.6
+ORD-10414,2026-01-07,CUST-1072,Electronics  ,Smartwatch,Europe,PayPal,3,396.43,0.0,16.34,1205.63,WELCOME15,3.7
+ORD-10415,2026-06-28,CUST-1160,Home & Kitchen,Desk Lamp,Asia Pacific,,2,186.8,0.0,0.35,373.95,,4.1
+ORD-10416,2026-04-11,CUST-1314,Fitness,Yoga Mat,Latin America,Credit Card,4,176.76,,11.01,682.7,,4.3
+ORD-10417,2026-06-14,CUST-1172,Home & Kitchen,Blender,Asia Pacific,PayPal,1,259.05,15.0,1.87,222.06,,3.7
+ORD-10418,2026-01-18,CUST-1035,Electronics,Smartwatch,Europe,Bank Transfer,4,214.28,5.0,2.11,816.37,,3.7
+ORD-10419,2026-05-03,CUST-1070,Electronics,Headphones,North America,PayPal,5,496.44,10.0,3.42,2237.4,,3.8
+ORD-10420,2026-03-02,CUST-1239,Home & Kitchen,Espresso Maker,Europe,Credit Card,2,168.43,0.0,12.22,349.08,WELCOME15,3.5
+ORD-10421,2026-06-09,CUST-1089,Electronics,Smartwatch,,Credit Card,1,177.14,15.0,10.86,161.43,VIP20,4.4
+ORD-10422,2026-05-26,CUST-1229,Fitness,Resistance Bands,Asia Pacific,Apple Pay,1,28.77,0.0,6.92,35.69,,4.1
+ORD-10423,2026-02-26,CUST-1280,Books & Media,Design Patterns,Europe,PayPal,5,49.49,0.0,15.38,262.83,,5.0
+ORD-10424,2026-04-11,CUST-1097,Apparel,Sneakers,North America,PayPal,1,121.23,0.0,0.55,121.78,,3.3
+ORD-10425,2026-03-31,CUST-1264,Fitness,Resistance Bands,  North America ,Bank Transfer,5,155.6,5.0,7.61,746.71,SAVE10,
+ORD-10426,2026-06-19,CUST-1245,Fitness,Dumbbell Set,Asia Pacific,Bank Transfer,3,58.38,0.0,7.29,182.43,,3.7
+ORD-10427,2026-06-29,CUST-1211,Electronics,SSD Drive,Europe,Credit Card,2,587.45,0.0,16.38,1191.28,,5.0
+ORD-10428,2026-02-01,CUST-1240,Electronics,Smartwatch,North America,PayPal,1,534.8,0.0,8.01,542.81,WELCOME15,4.4
+ORD-10429,2026-02-02,CUST-1219,Apparel,Sneakers,Latin America,Credit Card,4,19.49,0.0,9.96,87.92,SAVE10,4.0
+ORD-10430,2026-05-27,CUST-1138,Home & Kitchen,Blender,North America,Bank Transfer,4,22.79,10.0,16.83,98.87,,5.0
+ORD-10431,2026-01-04,CUST-1322,Books & Media,Design Patterns,Europe,Credit Card,3,21.09,,1.06,61.17,WELCOME15,3.7
+ORD-10432,2026-06-21,CUST-1284,Electronics,Webcam,North America,PayPal,5,553.35,0.0,0.33,2767.08,,4.1
+ORD-10433,2026-03-23,CUST-1291,Electronics,Headphones,Europe,Credit Card,1,486.78,,13.79,403.21,VIP20,4.4
+ORD-10434,2026-04-03,CUST-1259,Electronics,SSD Drive,Europe,Credit Card,1,584.95,10.0,17.14,543.6,,3.0
+ORD-10435,2026-05-21,CUST-1151,Electronics,SSD Drive,Europe,Debit Card,3,495.55,0.0,8.56,1495.21,,3.9
+ORD-10436,2026-05-12,CUST-1009,Apparel,Backpack,Europe,Credit Card,1,90.05,0.0,13.02,103.07,WELCOME15,3.9
+ORD-10437,2026-04-03,CUST-1203,Home & Kitchen  ,Blender,North America,PayPal,2,,15.0,5.46,412.17,SAVE10,5.0
+ORD-10438,2026-03-21,CUST-1272,Electronics,Headphones,Europe,PayPal,4,262.4,0.0,3.25,1052.85,,4.5
+ORD-10439,2026-03-27,CUST-1057,Books & Media,Design Patterns,North America,Credit Card,4,35.76,5.0,16.55,152.44,,4.2
+ORD-10440,2026-06-18,CUST-1178,Apparel,T-Shirt,Asia Pacific,Credit Card,1,49.36,,9.62,54.04,,4.2
+ORD-10441,2026-04-13,CUST-1010,Apparel,T-Shirt,Europe,Credit Card,1,90.25,0.0,3.36,93.61,WELCOME15,3.5
+ORD-10442,2026-03-11,CUST-1105,Apparel,Backpack,  Asia Pacific ,Credit Card,5,88.25,5.0,14.92,434.11,VIP20,4.6
+ORD-10443,2026-03-30,CUST-1007,Electronics,Smartwatch,Asia Pacific,Debit Card,2,111.33,5.0,6.86,218.39,,3.8
+ORD-10444,2026-05-01,CUST-1288,Books & Media,Python Cookbook,Europe,Apple Pay,5,39.04,0.0,2.68,197.88,,3.5
+ORD-10445,2026-03-07,CUST-1082,Apparel,T-Shirt,North America,Debit Card,3,39.34,0.0,2.98,121.0,,2.7
+ORD-10446,2026-06-11,CUST-1339,Fitness,Resistance Bands,Europe,Credit Card,2,116.61,10.0,9.65,219.55,VIP20,4.8
+ORD-10447,2026-02-02,CUST-1186,Apparel,Backpack,Asia Pacific,Credit Card,4,123.46,,13.96,507.8,,4.7
+ORD-10448,2026-01-05,CUST-1269,Home & Kitchen,Blender,Latin America,Credit Card,5,92.02,0.0,8.62,468.72,SAVE10,3.4
+ORD-10449,2026-06-04,CUST-1112,Electronics,Webcam,Europe,PayPal,3,124.04,0.0,7.41,379.53,SAVE10,4.1
+ORD-10450,2026-06-05,CUST-1085,Home & Kitchen,Blender,Asia Pacific,Credit Card,3,51.48,0.0,7.76,162.2,,4.1
+ORD-10451,2026-06-24,CUST-1192,Electronics,Webcam,Asia Pacific,Bank Transfer,3,488.67,5.0,13.04,1405.75,,3.5
+ORD-10452,2026-03-17,CUST-1128,Books & Media,Python Cookbook,,PayPal,2,37.67,0.0,11.99,87.33,SAVE10,4.3
+ORD-10453,2026-02-07,CUST-1099,Electronics,Headphones,Latin America,PayPal,1,260.09,0.0,17.64,277.73,VIP20,3.5
+ORD-10454,2026-04-04,CUST-1246,Electronics,Smartwatch,North America,Apple Pay,4,196.48,10.0,13.86,721.19,VIP20,4.5
+ORD-10455,2026-02-08,CUST-1201,Fitness,Resistance Bands,North America,Bank Transfer,2,47.88,10.0,13.59,99.77,,3.8
+ORD-10456,2026-06-15,CUST-1026,Apparel,Jacket,North America,Credit Card,5,121.54,0.0,14.78,622.48,,4.8
+ORD-10457,2026-03-18,CUST-1309,Home & Kitchen,Desk Lamp,Asia Pacific,Debit Card,4,195.38,10.0,9.1,712.47,WELCOME15,4.4
+ORD-10458,2026-02-08,CUST-1139,Electronics,SSD Drive,Asia Pacific,Credit Card,3,172.86,,7.82,422.68,SAVE10,3.5
+ORD-10459,2026-06-11,CUST-1340,Home & Kitchen,Air Fryer,  Latin America ,PayPal,5,202.58,0.0,15.43,1028.33,SAVE10,4.8
+ORD-10460,2026-03-27,CUST-1179,Books & Media  ,Python Cookbook,Europe,,2,27.77,0.0,2.45,57.99,,3.7
+ORD-10461,2026-06-06,CUST-1092,Electronics,Webcam,Europe,Bank Transfer,5,111.11,10.0,15.29,515.28,WELCOME15,4.4
+ORD-10462,2026-01-12,CUST-1077,Electronics,Headphones,North America,Credit Card,3,437.35,0.0,6.13,1318.18,,
+ORD-10463,2026-02-04,CUST-1162,Electronics,Headphones,Europe,Credit Card,1,210.13,20.0,16.53,184.63,,4.4
+ORD-10464,2026-01-20,CUST-1054,Books & Media,Python Cookbook,North America,Credit Card,5,32.92,15.0,15.88,155.79,VIP20,4.9
+ORD-10465,2026-06-18,CUST-1107,Home & Kitchen,Blender,Europe,Credit Card,5,171.45,0.0,14.6,871.85,VIP20,4.7
+ORD-10466,2026-05-23,CUST-1016,Electronics,SSD Drive,Europe,Credit Card,2,112.38,0.0,1.4,226.16,,3.6
+ORD-10467,2026-05-20,CUST-1085,Books & Media,Python Cookbook,Latin America,Credit Card,4,,5.0,15.42,113.08,,3.6
+ORD-10468,2026-06-09,CUST-1155,Home & Kitchen,Blender,North America,Apple Pay,5,,5.0,9.45,604.39,,4.6
+ORD-10469,2026-01-14,CUST-1086,Apparel,Backpack,North America,Credit Card,2,28.55,0.0,3.01,60.11,VIP20,4.5
+ORD-10470,2026-03-04,CUST-1190,Home & Kitchen,Air Fryer,Europe,Credit Card,5,110.95,5.0,9.12,536.13,WELCOME15,4.6
+ORD-10471,2026-05-20,CUST-1320,Electronics,SSD Drive,North America,Credit Card,4,531.59,0.0,10.89,2137.25,VIP20,3.7
+ORD-10472,2026-02-22,CUST-1078,Apparel,T-Shirt,Latin America,Apple Pay,2,101.18,0.0,2.36,204.72,SAVE10,4.8
+ORD-10473,2026-06-15,CUST-1185,Books & Media,Python Cookbook,North America,Credit Card,2,34.37,,15.64,77.51,WELCOME15,3.4
+ORD-10474,2026-06-14,CUST-1176,Apparel,Jacket,,PayPal,3,68.64,20.0,1.17,165.91,,
+ORD-10475,2026-04-09,CUST-1139,Fitness,Resistance Bands,Europe,Credit Card,3,150.06,5.0,,431.53,WELCOME15,
+ORD-10476,2026-05-19,CUST-1349,Electronics,Headphones,,Credit Card,3,305.52,0.0,4.96,921.52,,
+ORD-10477,2026-01-25,CUST-1005,Fitness,Yoga Mat,Latin America,Bank Transfer,3,80.37,10.0,2.46,219.46,,4.6
+ORD-10478,2026-04-11,CUST-1073,Electronics,SSD Drive,North America,Credit Card,5,158.46,5.0,15.17,767.86,SAVE10,3.8
+ORD-10479,2026-03-15,CUST-1238,Electronics,Smartwatch,Asia Pacific,Apple Pay,3,292.2,5.0,7.85,840.62,WELCOME15,4.4
+ORD-10480,2026-06-12,CUST-1096,Apparel,Sneakers,Europe,Credit Card,5,46.84,5.0,9.73,232.22,VIP20,2.9
+ORD-10481,2026-05-22,CUST-1104,Home & Kitchen,Air Fryer,Europe,Credit Card,4,68.16,0.0,14.16,286.8,SAVE10,5.0
+ORD-10482,2026-05-28,CUST-1148,Home & Kitchen,Desk Lamp,North America,Bank Transfer,4,41.01,0.0,,166.25,VIP20,4.2
+ORD-10483,2026-05-15,CUST-1255,Electronics  ,Webcam,North America,Credit Card,3,128.43,10.0,2.46,349.22,VIP20,5.0
+ORD-10484,2026-04-10,CUST-1310,Books & Media,Data Engineering,North America,Debit Card,1,35.47,10.0,0.42,32.34,SAVE10,4.1
+ORD-10485,2026-06-15,CUST-1085,Electronics,SSD Drive,Europe,Credit Card,4,,0.0,7.97,897.93,,4.6
+ORD-10486,2026-06-09,CUST-1208,Home & Kitchen,Espresso Maker,,PayPal,3,79.25,10.0,6.98,220.95,,4.4
+ORD-10487,2026-04-26,CUST-1098,Home & Kitchen,Air Fryer,Asia Pacific,Bank Transfer,2,50.14,10.0,7.09,97.34,,5.0
+ORD-10488,2026-05-09,CUST-1100,Apparel,T-Shirt,Asia Pacific,PayPal,2,44.95,5.0,16.0,101.41,,5.0
+ORD-10489,2026-03-23,CUST-1162,Electronics,SSD Drive,Asia Pacific,PayPal,5,577.06,0.0,12.28,2897.58,WELCOME15,2.0
+ORD-10490,2026-01-19,CUST-1096,Apparel,Backpack,North America,Bank Transfer,5,109.36,10.0,16.57,508.69,,4.2
+ORD-10491,2026-04-06,CUST-1275,Books & Media,Python Cookbook,North America,Credit Card,3,36.67,10.0,5.16,104.17,,4.2
+ORD-10492,2026-03-13,CUST-1208,Electronics,Smartwatch,North America,Credit Card,4,483.24,10.0,3.38,1743.04,WELCOME15,3.9
+ORD-10493,2026-04-15,CUST-1083,Fitness,Resistance Bands,  Asia Pacific ,PayPal,3,175.53,10.0,12.44,486.37,,3.3
+ORD-10494,2026-02-10,CUST-1170,Fitness,Dumbbell Set,North America,Bank Transfer,2,64.81,0.0,12.86,142.48,SAVE10,
+ORD-10495,2026-04-14,CUST-1110,Electronics,Headphones,North America,Credit Card,2,237.54,0.0,11.18,486.26,WELCOME15,
+ORD-10496,2026-01-20,CUST-1108,Books & Media,Design Patterns,Europe,PayPal,3,21.46,15.0,16.45,71.17,,3.1
+ORD-10497,2026-03-23,CUST-1246,Electronics,Headphones,North America,PayPal,2,159.74,15.0,1.86,273.42,WELCOME15,
+ORD-10498,2026-03-02,CUST-1268,Apparel,T-Shirt,North America,Credit Card,3,75.48,0.0,11.07,237.51,WELCOME15,3.8
+ORD-10499,2026-02-06,CUST-1071,Electronics,SSD Drive,Europe,Apple Pay,1,438.72,,7.25,402.1,SAVE10,
+ORD-10361,2026-02-07,CUST-1066,Home & Kitchen,Espresso Maker,Europe,Bank Transfer,2,194.46,5.0,15.93,385.4,SAVE10,4.0
+ORD-10073,2026-01-28,CUST-1301,Apparel,Backpack,Asia Pacific,Credit Card,1,54.85,0.0,7.5,62.35,VIP20,
+ORD-10374,2026-02-20,CUST-1057,Electronics,Webcam,  Europe ,Apple Pay,3,326.08,0.0,4.71,982.95,WELCOME15,4.6
+ORD-10155,2026-03-21,CUST-1277,Books & Media,Data Engineering,Europe,PayPal,5,57.69,20.0,11.04,241.8,,4.1
+ORD-10104,2026-06-06,CUST-1099,Apparel,Backpack,Asia Pacific,Bank Transfer,1,48.1,10.0,2.33,45.62,WELCOME15,4.0
+ORD-10394,2026-01-24,CUST-1138,Apparel,Sneakers,Latin America,Apple Pay,5,26.41,5.0,17.8,143.25,SAVE10,5.0
+ORD-10377,2026-04-05,CUST-1244,Electronics,Smartwatch,Latin America,Credit Card,5,362.51,20.0,17.28,1467.32,,3.6
+ORD-10124,2026-01-10,CUST-1042,Electronics,SSD Drive,North America,Bank Transfer,4,,0.0,1.93,2431.73,VIP20,2.6
+ORD-10068,2026-06-26,CUST-1082,Apparel,Backpack,  North America ,PayPal,4,135.02,10.0,9.74,495.81,VIP20,4.1
+ORD-10450,2026-06-05,CUST-1085,Home & Kitchen,Blender,Asia Pacific,Credit Card,3,51.48,0.0,7.76,162.2,,4.1

@@ -1,0 +1,68 @@
+name: ecommerce-analytics-pipeline
+
+ingestion:
+  input_paths:
+    - data/raw/ecommerce_sales_2026.csv
+    - data/raw/ecommerce_returns.xlsx
+    - data/raw/ecommerce_events.json
+  excel_sheet: 0
+  encoding: utf-8
+
+cleaning:
+  drop_duplicates: true
+  strip_whitespace: true
+  auto_parse_dates: true
+  parse_dates:
+    - order_date
+    - return_date
+    - event_timestamp
+  numeric_imputation: median
+  categorical_imputation: mode
+  column_imputation:
+    discount_pct: zero
+    coupon_code: unknown
+    refund_amount: median
+  outlier_method: iqr
+  outlier_action: clip
+  outlier_threshold: 1.5
+  exclude_id_columns:
+    - order_id
+    - customer_id
+    - return_id
+    - event_id
+    - id
+
+analytics:
+  percentiles: [0.05, 0.25, 0.5, 0.75, 0.95]
+  group_by_columns:
+    - category
+    - region
+    - payment_method
+    - return_reason
+    - event_type
+  time_freq: W
+  top_n_categories: 8
+
+visualization:
+  enabled: true
+  dpi: 150
+  style: seaborn-v0_8-whitegrid
+  max_numeric_charts: 6
+  max_categorical_charts: 4
+
+output:
+  output_dir: outputs
+  export_cleaned_formats:
+    - csv
+    - xlsx
+    - json
+  generate_markdown_report: true
+  generate_json_metrics: true
+  generate_html_dashboard: true
+
+schedule:
+  mode: interval
+  interval_seconds: 3600
+  daily_time: "02:00"
+  max_runs: null
+  run_immediately: true
