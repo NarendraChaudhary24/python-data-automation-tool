@@ -3,8 +3,15 @@
 from __future__ import annotations
 
 import math
+import os
+import tempfile
 from dataclasses import dataclass
 from pathlib import Path
+
+if "MPLCONFIGDIR" not in os.environ:
+    mpl_dir = Path(tempfile.gettempdir()) / "matplotlib"
+    mpl_dir.mkdir(parents=True, exist_ok=True)
+    os.environ["MPLCONFIGDIR"] = str(mpl_dir)
 
 import matplotlib
 
